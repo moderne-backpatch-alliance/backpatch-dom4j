@@ -1,2 +1,10 @@
+<!--
+
+    The declaration in this file MUST agree with the test case, see
+
+    org.dom4j.TestDocType#getExternalDeclarations()
+
+-->
+
 <!ELEMENT greeting (#PCDATA)>
 <!ATTLIST greeting source CDATA "external-dtd">
